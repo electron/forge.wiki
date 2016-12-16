@@ -31,4 +31,4 @@ const mainWindow = new BrowserWindow({
 });
 ```
 
-If you have any questions  you can ask in the Electron Slack channel (we hang out there a lot).  If you really can't make it work you can raise an issue here and we will help you out.
+If you have any questions  you can ask in the [Electron Slack channel](https://github.com/electron/electron#community) (we hang out there a lot).  If you really can't make it work you can raise an issue here and we will help you out.
